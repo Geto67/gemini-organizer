@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Gemini Organizer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #131314;
+            --card-bg: #1e1f20;
+            --text-primary: #e3e3e3;
+            --text-secondary: #b4b4b4;
+            --accent-color: #8ab4f8;
+            --border-color: #3c4043;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 90%;
+            margin: 40px 0;
+            padding: 40px;
+            background-color: var(--card-bg);
+            border-radius: 24px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 20px;
+        }
+
+        h1 { color: var(--accent-color); margin-bottom: 10px; }
+        h2 { color: var(--accent-color); margin-top: 30px; border-bottom: 1px solid var(--border-color); padding-bottom: 5px; }
+        
+        .brand { font-weight: 600; color: var(--text-primary); }
+        .date { font-size: 0.9em; color: var(--text-secondary); }
+        
+        section { margin-bottom: 40px; }
+        p { margin-bottom: 15px; color: var(--text-secondary); }
+        ul { margin-bottom: 15px; padding-left: 20px; color: var(--text-secondary); }
+
+        .lang-switch {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .lang-switch a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-size: 0.9em;
+            border: 1px solid var(--accent-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+
+        .lang-switch a:hover {
+            background-color: var(--accent-color);
+            color: var(--bg-color);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.8em;
+            color: var(--text-secondary);
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Gemini Organizer</h1>
+        <p class="date">Ultimo aggiornamento: 26 Febbraio 2026</p>
+    </header>
+
+    <div class="lang-switch">
+        <a href="#it">Italiano</a>
+        <a href="#en">English</a>
+    </div>
+
+    <section id="it">
+        <h2>Informativa sulla Privacy</h2>
+        <p>Questa informativa descrive come l'estensione <strong>Gemini Organizer</strong> gestisce i dati degli utenti.</p>
+        
+        <h3>1. Raccolta dei Dati</h3>
+        <p>Germano attribuisce la massima importanza alla tua privacy. L'estensione non raccoglie, non trasmette e non vende dati personali o informazioni sensibili. Non abbiamo accesso alle tue credenziali Google né al contenuto testuale delle tue chat.</p>
+
+        <h3>2. Utilizzo delle Informazioni</h3>
+        <p>L'estensione salva esclusivamente informazioni tecniche necessarie al suo funzionamento:</p>
+        <ul>
+            <li>Nomi delle cartelle e sottocartelle create.</li>
+            <li>ID univoci delle chat (per l'archiviazione).</li>
+            <li>Preferenze di visualizzazione (icone, emoji, ordinamento).</li>
+        </ul>
+
+        <h3>3. Archiviazione e Sicurezza</h3>
+        <p>Tutti i dati sono memorizzati esclusivamente sul dispositivo dell'utente tramite <code>chrome.storage.sync</code>. Se la sincronizzazione di Chrome è attiva, i dati sono crittografati da Google e sincronizzati tra i tuoi dispositivi autorizzati. Nessun dato viene mai inviato a server gestiti da Germano.</p>
+
+        <h3>4. Contatti</h3>
+        <p>Per domande riguardanti questa policy, puoi contattare Germano SA tramite i canali ufficiali.</p>
+    </section>
+
+    <section id="en">
+        <h2>Privacy Policy</h2>
+        <p>This policy describes how the <strong>Gemini Organizer</strong> extension handles user data.</p>
+        
+        <h3>1. Data Collection</h3>
+        <p>Germano values your privacy. This extension does not collect, transmit, or sell any personal data or sensitive information. We do not have access to your Google credentials or the content of your chats.</p>
+
+        <h3>2. Information Usage</h3>
+        <p>The extension only saves technical information required for its features:</p>
+        <ul>
+            <li>Folder and subfolder names created by the user.</li>
+            <li>Unique chat IDs (for organization purposes).</li>
+            <li>Display preferences (icons, emojis, sorting order).</li>
+        </ul>
+
+        <h3>3. Storage and Security</h3>
+        <p>All data is stored exclusively on the user's device via <code>chrome.storage.sync</code>. If Chrome sync is enabled, data is encrypted by Google and synced across your authorized devices. No data is ever sent to external servers managed by Germano SA.</p>
+
+        <h3>4. Contact</h3>
+        <p>For any questions regarding this policy, please contact Germano through official channels.</p>
+    </section>
+
+    <footer>
+        &copy; 2026 Sviluppato da Germano.
+    </footer>
+</div>
+
+</body>
+</html>
